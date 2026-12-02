@@ -26,7 +26,7 @@ We filter the universe of U.S. stock index contracts down to four highly liquid 
 Crucially, we evaluate the success of this technique using real-world constraints. Rather than relying on static in-sample fitting, we judge the performance based on how accurately rolling estimates forecast future benchmark returns out-of-sample. Once you understand the mechanics of this universal, plug-and-play framework, you can use these exact same liquid contracts to synthesize and forecast a wide variety of other sectors or custom portfolios.
 
 ## **🎓 Capstone: The Out-of-Sample Forecasting Challenge**
-In the final Notebook, you will put the theory of return spanning to the ultimate test. Stepping into the role of a quantitative researcher, your mission is to apply our four-contract futures toolkit to replicate the risk and return profiles of two distinct equity sectors: S&P 500 Financials and S&P 500 Information Technology.
+The Capstone Challenge puts the theory of return spanning to the ultimate test. Stepping into the role of a quantitative researcher, your mission is to apply our four-contract futures toolkit to replicate the risk and return profiles of two distinct equity sectors: S&P 500 Financials and S&P 500 Information Technology.
 
 This collaborative capstone exercise guides you through the complete lifecycle of a real-world quantitative workflow. You will:
 
